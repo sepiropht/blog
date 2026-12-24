@@ -1,7 +1,7 @@
 ---
 weight: 10
 title: "Chili Is a Poison—and Billions of Humans Love Poisoning Themselves"
-date: 2026-12-24T14:14:49.000Z
+date: 2026-12-24T14:24:03.000Z
 description: "Why hotter countries eat spicier food, why no mammal touches chili except us, and how culture becomes smarter than the people living in it."
 tags: ['x', 'anthropology', 'evolution', 'culture', 'science']
 type: post
@@ -41,4 +41,4 @@ So the next time you cry over a spicy plate, it isn't your taste buds talking—
 
 ---
 
-*Originally posted on [X](https://x.com/sepiropht/status/2136103305403068548) · Also on [YouTube Shorts](https://www.youtube.com/shorts/53s2gDRi6HI)*
+*Originally posted on [X](https://x.com/sepiropht/status/2136105630326980924) · Also on [YouTube Shorts](https://www.youtube.com/shorts/53s2gDRi6HI)*

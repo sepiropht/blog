@@ -1,7 +1,7 @@
 ---
 weight: 10
 title: "Le piment est un poison — et des milliards d'humains adorent s'empoisonner"
-date: 2026-12-24T14:14:49.000Z
+date: 2026-12-24T14:24:03.000Z
 description: "Pourquoi plus un pays est chaud, plus la cuisine pique, et comment une culture devient plus intelligente que les gens qui la vivent (Joseph Henrich)."
 tags: ['x', 'anthropologie', 'évolution', 'culture', 'science']
 type: post
@@ -41,4 +41,4 @@ La prochaine fois que tu pleures devant ton assiette, ce ne sont pas tes papille
 
 ---
 
-*Publié originalement sur [X](https://x.com/sepiropht/status/2136103305403068548) · Aussi sur [YouTube Shorts](https://www.youtube.com/shorts/53s2gDRi6HI)*
+*Publié originalement sur [X](https://x.com/sepiropht/status/2136105630326980924) · Aussi sur [YouTube Shorts](https://www.youtube.com/shorts/53s2gDRi6HI)*
