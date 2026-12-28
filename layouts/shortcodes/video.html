@@ -1,3 +1,19 @@
-<video src="{{ .Get "src" }}" {{ if .Get "controls" }}controls{{ end }} style="max-width:100%;border-radius:8px;" preload="metadata">
-  Your browser does not support the video tag.
-</video>
+{{- $vertical := eq (.Get "vertical") "true" -}}
+{{- $poster := .Get "poster" -}}
+{{- $caption := .Get "caption" -}}
+<figure class="video-embed{{ if $vertical }} video-embed--vertical{{ end }}">
+  <div class="video-embed__frame">
+    <video
+      src="{{ .Get "src" }}"
+      {{ if .Get "controls" }}controls{{ end }}
+      {{ if $poster }}poster="{{ $poster }}"{{ end }}
+      playsinline
+      preload="metadata"
+    >
+      Your browser does not support the video tag.
+    </video>
+  </div>
+  {{- if $caption }}
+  <figcaption class="video-embed__caption">{{ $caption }}</figcaption>
+  {{- end }}
+</figure>

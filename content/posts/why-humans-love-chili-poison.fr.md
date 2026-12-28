@@ -11,7 +11,7 @@ draft: false
 
 Le piment est un poison fabriqué par une plante pour qu'aucun mammifère ne la mange. Pourtant, des milliards d'humains en redemandent — et presque toujours dans les pays les plus chauds.
 
-{{< video src="/videos/why-humans-love-chili-poison.mp4" controls="true" >}}
+{{< video src="/videos/why-humans-love-chili-poison.mp4" controls="true" vertical="true" poster="/img/why-humans-love-chili-poison-poster.jpg" caption="Voir la vidéo (1 min 40)" >}}
 
 ## De la douleur, pas un goût
 

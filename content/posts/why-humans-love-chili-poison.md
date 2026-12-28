@@ -11,7 +11,7 @@ draft: false
 
 Chili is a poison designed by a plant so that no mammal would ever eat it. Yet billions of humans crave it—almost always in the hottest parts of the world.
 
-{{< video src="/videos/why-humans-love-chili-poison.mp4" controls="true" >}}
+{{< video src="/videos/why-humans-love-chili-poison-en.mp4" controls="true" vertical="true" poster="/img/why-humans-love-chili-poison-poster.jpg" caption="1 min 45 — French audio, English subtitles" >}}
 
 ## Pain, Not Taste
 
